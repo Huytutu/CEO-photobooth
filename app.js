@@ -68,6 +68,34 @@ let FRAME_POSITIONS = {
             { "x": 53, "y": 1020, "centerX": false },
             { "x": 58, "y": 1386, "centerX": false }
         ]
+    },
+    "./Frames/tsdv1.png": {
+        "photoSize": {
+            "width": 1892,
+            "height": 1221
+        },
+        "bleed": 25,
+        "positions": [
+            { "x": 234, "y": 485, "centerX": false },
+            { "x": 234, "y": 1981, "centerX": false },
+            { "x": 234, "y": 3484, "centerX": false },
+            { "x": 234, "y": 4985, "centerX": false }
+        ]
+    },
+    "./Frames/tsdv2.png": {
+        "photoSize": {
+            "width": 3014,
+            "height": 2016
+        },
+        "bleed": 50,
+        "positions": [
+            { "x": 290, "y": 2710, "centerX": false },
+            { "x": 3714, "y": 2710, "centerX": false },
+            { "x": 290, "y": 5374, "centerX": false },
+            { "x": 3714, "y": 5374, "centerX": false },
+            { "x": 290, "y": 8012, "centerX": false },
+            { "x": 3714, "y": 8012, "centerX": false }
+        ]
     }
 };
 
@@ -788,7 +816,9 @@ function loadFrames() {
         { name: 'PTB', path: './Frames/PTB.png' },
         { name: 'PTB_4', path: './Frames/PTB_4.png' },
         { name: 'PTB_6', path: './Frames/PTB_6.png' },
-        { name: 'PTB_new', path: './Frames/PTB_new.png' }
+        { name: 'PTB_new', path: './Frames/PTB_new.png' },
+        { name: 'tsdv1', path: './Frames/tsdv1.png' },
+        { name: 'tsdv2', path: './Frames/tsdv2.png' }
     ];
 
     frameGrid.innerHTML = '';
