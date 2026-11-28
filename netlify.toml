@@ -1,21 +1,14 @@
-# Netlify configuration
+# Static site: no build step, no functions.
 [build]
   publish = "."
-  functions = "netlify/functions"
 
-# Expose Netlify Functions under /api/* for convenience
-[[redirects]]
-  from = "/api/upload"
-  to = "/.netlify/functions/upload"
-  status = 200
+# 3D models, textures and prop pictures rarely change: let browsers (and kiosk devices) keep them for a week
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
 
-[[redirects]]
-  from = "/api/image-proxy"
-  to = "/.netlify/functions/image-proxy"
-  status = 200
-
-# SPA fallback — must be last
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

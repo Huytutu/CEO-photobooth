@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><defs>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="soft2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+<filter id="fuzz" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3.2"/></filter>
+<filter id="drop" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000" flood-opacity=".28"/></filter>
+<radialGradient id="gold" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#f2c94c"/><stop offset=".75" stop-color="#c58a1c"/><stop offset="1" stop-color="#7a4f0c"/></radialGradient>
+<linearGradient id="goldL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".5" stop-color="#e0a92e"/><stop offset="1" stop-color="#8a5a10"/></linearGradient>
+<radialGradient id="pearl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#f1ece4"/><stop offset=".85" stop-color="#cfc3b2"/><stop offset="1" stop-color="#a99a85"/></radialGradient>
+<radialGradient id="bw" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d1c6"/></radialGradient>
+<radialGradient id="bp" cx=".5" cy=".4"><stop offset="0" stop-color="#ffc6d4"/><stop offset="1" stop-color="#e58fa8"/></radialGradient>
+<linearGradient id="wb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfc6b8"/></linearGradient></defs><g filter="url(#drop)"><path d="M30 236 Q 128 170 226 236" stroke="url(#wb)" stroke-width="14" fill="none" stroke-linecap="round"/><g transform="rotate(-12 88 120)"><ellipse cx="88" cy="110" rx="30" ry="96" fill="url(#bw)"/><ellipse cx="88" cy="118" rx="14" ry="72" fill="url(#bp)"/></g><ellipse cx="76" cy="70" rx="6" ry="24" fill="#fff" opacity="0.5" filter="url(#soft)" transform="rotate(-12 76 70)"/><g transform="rotate(12 168 120)"><ellipse cx="168" cy="110" rx="30" ry="96" fill="url(#bw)"/><ellipse cx="168" cy="118" rx="14" ry="72" fill="url(#bp)"/></g><ellipse cx="156" cy="70" rx="6" ry="24" fill="#fff" opacity="0.5" filter="url(#soft)" transform="rotate(12 156 70)"/></g></svg>

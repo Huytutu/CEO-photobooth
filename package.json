@@ -1,8 +1,0 @@
-{
-  "name": "ceo-photobooth",
-  "version": "1.0.0",
-  "description": "CEO Photobooth - capture with frames",
-  "dependencies": {
-    "node-fetch": "^2.7.0"
-  }
-}

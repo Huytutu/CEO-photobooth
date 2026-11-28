@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><defs>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="soft2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+<filter id="fuzz" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3.2"/></filter>
+<filter id="drop" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000" flood-opacity=".28"/></filter>
+<radialGradient id="gold" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#f2c94c"/><stop offset=".75" stop-color="#c58a1c"/><stop offset="1" stop-color="#7a4f0c"/></radialGradient>
+<linearGradient id="goldL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".5" stop-color="#e0a92e"/><stop offset="1" stop-color="#8a5a10"/></linearGradient>
+<radialGradient id="pearl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#f1ece4"/><stop offset=".85" stop-color="#cfc3b2"/><stop offset="1" stop-color="#a99a85"/></radialGradient>
+<linearGradient id="felt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a3424"/><stop offset=".45" stop-color="#8a6a4a"/><stop offset="1" stop-color="#3a281a"/></linearGradient>
+<linearGradient id="brimG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5a3c"/><stop offset="1" stop-color="#2e1f13"/></linearGradient>
+<linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a22"/><stop offset=".5" stop-color="#151010"/><stop offset="1" stop-color="#2a1f1a"/></linearGradient></defs><g filter="url(#drop)">
+<ellipse cx="128" cy="172" rx="118" ry="30" fill="url(#brimG)"/>
+<path d="M58 168 C 58 100, 84 68, 128 72 C 172 68, 198 100, 198 168 Z" fill="url(#felt)"/>
+<path d="M98 80 Q 128 106 158 80" stroke="#2a1a10" stroke-opacity=".45" stroke-width="7" fill="none" stroke-linecap="round" filter="url(#soft2)"/>
+<path d="M58 140 Q 128 152 198 140 L 198 166 Q 128 178 58 166 Z" fill="url(#band)"/>
+<ellipse cx="96" cy="104" rx="16" ry="26" fill="#fff" opacity="0.28" filter="url(#soft)" transform="rotate(15 96 104)"/><ellipse cx="70" cy="166" rx="30" ry="5" fill="#fff" opacity="0.25" filter="url(#soft)" transform="rotate(0 70 166)"/></g></svg>
